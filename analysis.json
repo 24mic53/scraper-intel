@@ -1,0 +1,46 @@
+{
+  "fathers": [
+    "https://www.ynet.co.il",
+    "https://www.ynet.co.il/activism",
+    "https://www.ynet.co.il/news",
+    "https://www.ynet.co.il/weather"
+  ],
+  "hierarchy": {
+    "https://www.ynet.co.il": [
+      "https://www.ynet.co.il/activism",
+      "https://www.ynet.co.il/architecture",
+      "https://www.ynet.co.il/capital",
+      "https://www.ynet.co.il/dating",
+      "https://www.ynet.co.il/digital",
+      "https://www.ynet.co.il/economy",
+      "https://www.ynet.co.il/entertainment",
+      "https://www.ynet.co.il/environment-science",
+      "https://www.ynet.co.il/fashion",
+      "https://www.ynet.co.il/food",
+      "https://www.ynet.co.il/games",
+      "https://www.ynet.co.il/health",
+      "https://www.ynet.co.il/judaism",
+      "https://www.ynet.co.il/laisha",
+      "https://www.ynet.co.il/news",
+      "https://www.ynet.co.il/parents",
+      "https://www.ynet.co.il/plus",
+      "https://www.ynet.co.il/radio",
+      "https://www.ynet.co.il/redmail",
+      "https://www.ynet.co.il/sport",
+      "https://www.ynet.co.il/vacation",
+      "https://www.ynet.co.il/weather",
+      "https://www.ynet.co.il/wellness",
+      "https://www.ynet.co.il/wheels"
+    ],
+    "https://www.ynet.co.il/weather": [
+      "https://www.ynet.co.il/weather/tel-aviv-yafo"
+    ],
+    "https://www.ynet.co.il/news": [
+      "https://www.ynet.co.il/news/247",
+      "https://www.ynet.co.il/news/magazine"
+    ],
+    "https://www.ynet.co.il/activism": [
+      "https://www.ynet.co.il/activism/israel2048"
+    ]
+  }
+}
